@@ -7,9 +7,9 @@ Getting unstructured data and transforming them into structured database tables 
 ## Algorithm
 1. Create a structure for each type of line in the file containing:
    * A regex expression containing groups with each group being a column to be captured.
-* A comma separated list of column names
-* A list of predefined column values with column names
-* The table name where the data should be inserted.
+   * A comma separated list of column names
+   * A list of predefined column values with column names
+   * The table name where the data should be inserted.
 
 2. Use this structure to parse the input line by line and create database insert statements.
 
