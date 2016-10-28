@@ -13,7 +13,7 @@ Getting unstructured data and transforming them into structured database tables 
 
 2. Use this structure to parse the input line by line and create database insert statements.
 
-![LinesToDB_Diagram](http://45.55.0.197:88/images/regex.PNG)Welcome to the regex wiki!
+![LinesToDB_Diagram](http://45.55.0.197:88/images/regex.PNG)
 
 ## Sample Applications:
 
