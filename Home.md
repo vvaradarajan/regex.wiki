@@ -1,6 +1,7 @@
 # LinesToDB
 ## Overview
 Getting unstructured data and transforming them into structured database tables is the problem attacked here. This is a complex issue, and the solution here is only for the simple case. The simple case is a text file containing data that conforms to the following:
+
 1. It is line delimited.
 2. The fields are extractable using Regular Expressions
 
